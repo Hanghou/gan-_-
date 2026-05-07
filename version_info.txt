@@ -1,0 +1,33 @@
+# UTF-8
+
+# 用于在 Windows 资源管理器中显示程序信息
+
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'080404b0',
+        [StringStruct(u'CompanyName', u'努美科技有限公司'),
+        StringStruct(u'FileDescription', u'Keithley 2400 控制软件'),
+        StringStruct(u'FileVersion', u'1.0.0.0'),
+        StringStruct(u'InternalName', u'KickStart'),
+        StringStruct(u'LegalCopyright', u'Copyright (C) 2026'),
+        StringStruct(u'OriginalFilename', u'KickStart.exe'),
+        StringStruct(u'ProductName', u'KickStart'),
+        StringStruct(u'ProductVersion', u'1.0.0.0')])
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [2052, 1200])])
+  ]
+)
